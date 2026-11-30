@@ -1,0 +1,7 @@
+# Christmas theme: fir green background, berry red buttons, cream text.
+[theme]
+base = "dark"
+primaryColor = "#D7263D"
+backgroundColor = "#12372A"
+secondaryBackgroundColor = "#1C4D3A"
+textColor = "#FDF6EC"
